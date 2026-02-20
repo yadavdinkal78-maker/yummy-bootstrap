@@ -1,0 +1,786 @@
+.pass1{
+    display: flex;
+    justify-content: space-around;
+
+}
+ul{
+    display: flex;
+   justify-content: space-around; 
+   width: 700px;
+
+}
+li{
+    display: flex;
+}
+
+.butt{
+    border-radius:50px ;
+   background:rgb(189, 29, 29);
+    color: white;
+    width:100px;
+    height:40px;
+  
+
+    
+}
+.pass{
+    display:  flex;
+    justify-content: space-around;
+    margin-top: 20px;
+
+}
+.a1{
+    margin-left:210px;
+font-style: italic;
+font-size:70px;
+
+}
+.ul{
+    margin-right: 200px;
+    margin-top: 90px;
+}
+.butt2{
+    margin-left: 200px;
+    border-radius:50px ;
+    background: red;
+    color: white;
+    height:30px ;
+    font-size: 20px;  
+}
+.butt2:hover{
+    background: white;
+}
+.t9{
+    font-size:20px;
+  
+}
+.a4{
+    margin-left:900px;
+    height:500px;
+    width: 500px;
+    margin-top:-340px;
+}
+.a4:hover{
+transition:30s;
+
+transform: rotate(190deg);
+height: 500px;
+
+}
+.pass3{
+    margin-left: 750px;
+       margin-top: 100px;
+
+}
+.w1{
+   margin-right: 40px;
+}
+.e1{
+    margin-right:80px ;
+    font-size:20px ;
+
+}
+.y1{
+    color: red;
+    font-size:20px ;
+}
+.ts1{
+    margin-left:200px;
+    margin-top:40px;
+}
+
+.b1{
+    margin-top: -270px;
+  height:600px;
+  width: 700px;
+  margin-left:200px;
+}
+.b2{
+    margin-left: 950px;
+    height:350px;
+    width:450px;
+    margin-top:-250px;
+   
+
+}
+.tu1{
+    border: solid 3px ;
+    color: black ;
+    margin-left:195px;
+    width:700px ;
+    height:100px;
+    display: flex ;
+    justify-content: center;
+    margin-top:-100px;
+
+
+}
+.dikku{
+    margin-right 50px;
+
+   color: red;
+}
+.uss1{
+    display: flex;
+    justify-content: space-around;
+    border:solid 3px;
+  
+
+
+}
+.d1{
+  border: solid 4px rgb(224, 221, 221);
+  height: 350px;
+  width:400px;
+  margin-left:80px;
+  background-color: red;
+  
+}
+.kol1{
+    margin-top:30px ;
+    margin-left: 120px;
+    border-radius:50px;
+    width: 150px;
+    height:50px ;
+}
+.d2{
+    border: solid 1px rgb(230, 225, 225);
+    height:350px ;
+    width:260px;
+margin-right: 10x;
+   background-color:white;
+
+}
+.po1{
+    margin-left:100px;
+}
+.bh1{
+
+   margin-left: 30px;
+}
+.labo2{
+    margin-left: 30px;
+}
+.d3{
+    border: solid 3px rgb(207, 203, 203);
+    height:350px ;
+    width:250px;
+margin-right: 20px;
+    background-color:white ;
+    display: flexs;
+    justify-content: center ;
+    align-items: center;
+ 
+}
+.daimo{
+    margin-left: 100px;
+}
+.daimo1{
+    margin-left: 45px;
+}
+.labo4{
+    margin-left: 100px;
+}
+.labo{
+    margin-left: 40px;
+}
+
+.d4{
+    border: solid 3px rgb(188, 182, 182);
+    height:350px ;
+    width:250px;
+    margin-right:70px;
+    background-color:white ;
+ 
+}
+.main3{
+display: flex;
+justify-content:space-around;
+margin-top: 100px;
+background-color: rgb(192, 190, 190) ;
+
+}
+.pass6{
+   height: 400px;
+   width: 2000px;
+    background-image: url(https://bootstrapmade.com/content/demo/Yummy/assets/img/about.jpg);
+    background-size: cover;
+    background-repeat:no-repeat ;
+   align-items: end;
+   color: dark white;
+   margin-top: 100px;
+
+}
+.pass10{
+    display: flex; 
+   justify-content:space-around;
+   align-items: end;
+   width:1500px ;
+   color: white;
+   font-size:60px;
+   margin-top:180px ;
+  
+}
+.pass11{
+    display: flex;
+    justify-content: space-around;
+    width:1500px ;
+    color: dark white;
+    margin-top: -70px;
+    margin-left:50px;
+}
+.saas1{
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+   margin-right:500px;
+}
+.saas2{
+    display: flex;
+    justify-content: space-around;
+    width:400px;
+  margin-right: 50px;
+}
+.v1{
+    margin-left:220px;
+
+}
+.v2{
+    margin-left:110px ;
+    font-size: 30px;
+}
+.v3{
+    color: red;
+}
+.v5{
+    margin-left:220px;
+    margin-top:20px;
+}
+.v6{
+ margin-left:210px;
+font-size:20px ;
+
+ 
+ color: red;
+
+}
+.c13{
+    display: flex;
+    justify-content: space-around;
+    width:1500px;  
+}
+.aut1{
+    margin-left:80px;
+    font-size: 30px;
+
+}
+.aut2{
+    margin-left:60px;
+    margin-top: -20px;
+}
+.aut3{
+    margin-left:120px ;
+    font-size:30px;
+    color: #ff0000;
+    margin-top: -15px;
+}
+
+.c1{
+    margin-left:110px;
+    font-size: 30px;
+}
+.c2{
+    margin-left: 70px;
+    margin-top: -20px;
+}
+.c3{
+    margin-left:130px;
+    font-size: 30px;
+    color: #ff0000;
+    margin-top: -15px;
+}
+.est1{
+    margin-left:110px;
+    font-size: 30px;
+
+}
+.est2{
+    margin-left: 70px;
+    margin-top: -20px;
+
+}
+.est3{
+    margin-left:150px;
+    font-size: 30px;
+    color: #ff0000;
+ margin-top:-15px ;   
+}
+.c15{
+    display: flex;
+    justify-content: space-around;
+    width: 1500px;
+
+}
+.eos1{
+    margin-left:50px;
+    font-size: 30px;
+
+
+}
+.eos2{
+    margin-left:30px;
+    margin-top: -20px;
+}
+.eos3{
+    margin-left:100px;
+    font-size: 30px;
+    color: #ff0000;
+ margin-top:-15px ;   
+}
+.eos4{
+    margin-left:60px;
+    font-size: 30px;
+
+}
+.eos5{
+    margin-left: 40px;
+    margin-top: -20px;
+}
+.eos6{
+    margin-left:100px;
+    font-size: 30px;
+    color: #ff0000;
+    margin-top: -15px;
+}
+.eos7{
+    margin-left:60px;
+    font-size: 30px;
+
+}
+.eos8{
+    margin-left: 70px;
+    margin-top: -20px;
+}
+.eos9{
+    margin-left:150px;
+    font-size: 30px;
+    color: #ff0000;
+ margin-top:-15px ;
+}
+.test1{
+  margin-left:700px;  
+}
+.test2{
+   margin-left:560px; 
+   font-size: 30px;
+}
+.say1{
+ color: #ff0000;
+}
+.test3{
+  margin-left: 300px;
+}
+.test4{ 
+    background-image:url(https://bootstrapmade.com/content/demo/Yummy/assets/img/testimonials/testimonials-3.jpg) ;
+background-size:cover ;
+background-repeat: no repeat;
+border-radius: 50%;
+margin-left: 910px;
+margin-top: -100px;
+
+}
+.c16{
+    background-color: rgb(227, 220, 220);
+    height: 500px;
+}
+.name1{
+    margin-left: 300px;
+    margin-top: -70px;
+}
+.name2{
+    margin-left:300px ;
+    color:rgb(238, 156, 3);
+}
+.gold1{
+    margin-top: 100px;
+    height:500px;
+    
+}
+.goldi2{
+    height: 600px;
+}
+.goldi3{
+    height: 600px; ;
+}
+.gold2{
+    margin-left: 600px;
+    margin-top: 300px;
+
+}
+.gold3{
+   color:lch(53.23% 104.58 40) ;
+}
+.gold4{
+ margin-right:900px ;
+    font-size: 30px;
+}
+ .gold5{
+    margin-left:80px;
+ } 
+ .wate1{
+   display: flex;
+   justify-content: space-around;
+   width: 1400px;
+
+
+ } 
+ .wate2{
+    background-image: url(https://img.freepik.com/free-photo/pleased-young-male-cook-chef-uniform-holding-plate-vegetables-showing-thumb-up-isolated-pink-space_141793-44743.jpg?t=st=1745321181~exp=1745324781~hmac=cce98ade9b4d432e40e9e2fb7ea9673c6d6e4d30acc7edfcb713e57b52c15356&w=1380 );
+    background-size: 300px;
+    background-repeat: no-repeat;
+    width:300px;
+    height: 400px;
+    border:solid 2px white ;
+
+
+ }
+ .write1{
+    margin-top: 250px;
+    margin-left: 100px;
+    font-size: 20px;
+    color: black;
+
+ }
+ .write2{
+    margin-left:110px ;
+    margin-top: -10px;
+ }
+.wate3{
+    background-image: url(https://img.freepik.com/premium-photo/portrait-handsome-positive-chef-cook-restaurant-kitchen_255667-76335.jpg?semt=ais_hybrid&w=740);
+    background-size:300px ;
+    background-repeat: no-repeat;
+    width: 300px;
+    height: 400px;
+    border:solid 2px white ;
+
+}
+.write4{
+    margin-top: 250px;
+    margin-left: 100px;
+    font-size: 20px;
+    color: black;
+
+}
+.write5{
+    margin-left:120px ;
+    margin-top: -10px;
+}
+.wate4{
+    background-image: url(https://www.escoffier.edu/wp-content/uploads/2021/08/Confident-smiling-female-chef-holding-two-plates-cooked-food-in-kitchen.jpeg);
+    background-size: 300px;
+    background-repeat:no-repeat ;
+    width: 300px;
+    height: 400px;
+    border:solid 2px white ;
+
+}
+.write7{
+    margin-top: 220px;
+    margin-left:70px;
+    font-size: 20px;
+    color: black;  
+}
+.write8{
+    margin-left:110px ;
+    margin-top: -10px;
+}
+.jpg1{
+
+  
+}
+.jpg5{
+    margin-left:700px;
+
+}
+.jpg3{
+
+    font-size: 30px;
+margin-left:600px ;
+}
+.jpg2{
+   
+    color: red;
+}
+
+.bull1{
+  margin-left: 200px;
+   height:500px ;
+   width: 400px;
+   background-color: rgb(173, 170, 170);
+   margin-top:-425px;
+}
+.sec1{
+    margin-top: 200px;
+   background-color:rgb(246, 239, 239);
+  
+  
+}
+.ww1{
+    border:solid 1px ;
+    height:400px;
+    width: 500px;
+    margin: 1200px;
+}
+.annu1{
+   
+width: 300px;
+height: 200px;
+
+}
+.annu2{
+    margin-left: 700px;
+   
+}
+.annu3{
+    margin-left:700px ;
+    margin-top:70px;
+  
+}
+.annu5{
+    margin-left:700px;
+   margin-top:70px ;
+}
+.annu6{
+   margin-left:930px ; 
+border-radius:2px ;
+background-color: #ff0000;
+color: white;
+margin-top:70px;
+font-size: 20px;
+}
+.front1{
+   background-color:  rgb(231, 225, 225);  
+   margin-top:100px ; 
+   height:400px ;
+}
+.gall1{
+    margin-left: 720px ;
+   
+}
+.gall2{
+    margin-left:650px ;
+    font-size: 30px ;
+}
+.gall3{
+   color: red; 
+   font-size:30px ;
+}
+.kajl1{
+    margin-left: 100px;
+}
+.nu4:hover{
+    color: blue;
+    border: 5px solid red;
+}
+.kajl3{
+    margin-left:720px ;
+}
+.kajl2{
+ margin-left:620px ;
+  font-size: 30px;
+}
+.kajl4{
+    color: #ff0000;
+}
+.kajl5{
+    margin-top: 100px;
+}
+.hot1{
+    border: solid 2px white;
+    height:450px ;
+    width: 1300px;
+    margin-left:100px ;
+
+}
+.hot2{
+    height:450px;
+    width:1300px;
+}
+.hot2:hover{
+    border: 5px solid white;
+}
+
+  .boxes{
+    display: flex;
+    margin-top: 50px;
+    margin-left:80px ;
+  }  
+.box5{
+    border: 2px solid wheat;
+    width: 640px;
+    height: 120px;
+    margin-left: 20px;
+}
+.box2{
+    margin-left: 70px;
+  margin-top: -30px;
+}
+.box3{
+    margin-left: 70px;
+    margin-top: -10px;
+   
+
+}
+.box4{
+    margin-left: 10px;
+        border-radius: 50% ;
+
+    margin-top: 30px;
+    
+}
+.texta{
+    margin-left: 10px;
+}
+
+    
+.textb{
+    margin-left:60px;
+    margin-top: -10px;
+}
+.textc{
+    border-radius: 50%;
+    margin-top: 20px;
+    margin-right: 10px;
+    color: red;
+}
+.fat1{
+ 
+    border-radius: 50%;
+    color: red;
+    margin-top: 40px;
+    font-size:36px;
+    margin-left:10px;
+}
+.fat2{
+  margin-left: 80px;
+  margin-top:-20px;
+}
+.fat3{
+    margin-left:80px ;
+    margin-top:-15px;
+}
+.clock1{
+    margin-left: 70px;
+    margin-top: -20px;
+}
+.clock2{
+    margin-left:50px;
+    margin-top: -15px;
+}
+.clock3{
+    border-radius: 50%;
+    margin-top:30px ;
+    color: red;
+    margin-left: 10px;
+    font-size: 36px;
+}
+.form12{
+    margin-left:200px;
+   height: 390px;
+   width: 1100px;
+   background-color:whitesmoke ;
+  margin-top:50px ;
+  
+}
+
+ 
+
+
+.form9{
+margin-left:20px;
+margin-top: 30px;
+}
+.form10{
+
+ 
+}
+.form15{
+    margin-top: 40px;
+    margin-left: 20px;
+}
+.form16{
+    margin-left: 20px;
+ margin-top:50px;
+    
+}
+.form17{
+    margin-left:470px ;
+    font-size: 20px;
+    border-radius:40px ;
+   background: #ff0000;
+   color: wheat;
+   margin-top: 50px;
+}
+.last1{
+    border: 2px solid black;
+    height: 300px;
+    width: 1500px;
+   justify-content: space-around;
+
+    margin-top: 70px;
+    display: flex;
+   background-color: black;
+   color: white;
+}
+ .last2{
+    margin-left: 80px;
+    color: white;
+   
+ }
+
+.css1{
+    margin-right: 100px;
+    color: white;
+  
+   
+}
+.top22{
+    color: red;
+}
+.top21{
+    color: red;
+}
+.top{
+    margin-left: 
+  
+}
+.top10{
+    margin-top:-70px ;
+  margin-left: 650px;
+  color: white;
+   
+}
+.top11{
+    margin-left: 40px;
+}
+.top12{
+color: red; 
+}
+.top27{
+
+    border-radius: 50%;
+  
+
+}
+.top26{
+   
+    border-radius: 50%; 
+}
+.top28{
+    
+    border-radius: 50%;
+}
+.top25{
+
+    border-radius: 50%;
+}
